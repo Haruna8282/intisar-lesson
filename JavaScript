@@ -1,0 +1,9 @@
+GET /languages
+
+GET /lessons/english
+
+POST /answer
+
+POST /login
+
+POST /register
